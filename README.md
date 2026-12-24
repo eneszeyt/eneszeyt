@@ -19,6 +19,15 @@ I'm also working my way toward SRE and observability, so lately I read and write
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat)
 
+## GitHub stats
+
+<p>
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=eneszeyt&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eneszeyt&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
+</p>
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=eneszeyt&hide_border=true&theme=github-dark-blue" />
+
 ## Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://linkedin.com/in/enes-zeytin)
