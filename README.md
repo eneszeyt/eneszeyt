@@ -2,7 +2,7 @@
 
 DevOps Engineer working on cloud-native systems with a focus on reliable CI/CD pipelines, container orchestration, and system observability.
 
-Currently working as a **DevOps Engineer at YegCloud**, contributing to **IBM ACE enterprise integration projects** by managing and improving **CI pipelines on Azure DevOps**.
+Currently working as a **DevOps Engineer at Machinarium**, a software consultancy, where I take care of **cloud infrastructure, deployments, and delivery pipelines** for e-commerce and AI-driven products.
 
 **Connect with me**  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://linkedin.com/in/enes-zeytin)
@@ -13,10 +13,11 @@ Currently working as a **DevOps Engineer at YegCloud**, contributing to **IBM AC
 
 ## What I Work On
 
-- Designing, maintaining, and improving CI/CD pipelines for enterprise integration systems  
-- Automating build, test, and deployment workflows using Azure DevOps and GitHub Actions  
-- Supporting containerized applications running on Kubernetes  
-- Improving system observability through metrics, monitoring, and dashboards  
+- Designing, maintaining, and improving CI/CD pipelines for multiple products and environments  
+- Automating build, test, and deployment workflows using GitHub Actions and Azure DevOps  
+- Running and scaling containerized applications on Kubernetes  
+- Managing cloud and on-prem infrastructure and keeping environments consistent  
+- Improving system observability through metrics, monitoring, and alerting  
 - Collaborating closely with development teams to reduce friction between code and production  
 
 ---
