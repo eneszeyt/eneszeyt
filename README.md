@@ -4,7 +4,12 @@ DevOps engineer at Machinarium, a software consultancy. I look after the infrast
 
 Most of my day goes into CI/CD pipelines (GitHub Actions and GitLab), Kubernetes, and Google Cloud, plus the monitoring and alerting that tells us when something breaks. I like pipelines that are boring, environments that behave the same way everywhere, and systems a new teammate can understand in an afternoon.
 
-I'm also working my way toward SRE and observability, so lately I read and write mostly about metrics, alerting, and making systems easier to debug. I write about it on Medium when I have something worth sharing.
+## What I've been working on
+
+- Building the tooling to move a platform from a single server to a highly available Kubernetes setup, including database failover, shared storage, and signed offline installs
+- Running self-hosted CI runners and automated, gated deployments across staging, pre-production, and production
+- Setting up backups together with regular restore drills, so we know they actually work
+- Monitoring and alert routing that escalates to the team when nobody picks an alert up
 
 ## Tools I use
 
@@ -19,14 +24,9 @@ I'm also working my way toward SRE and observability, so lately I read and write
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat)
 
-## GitHub stats
+## Learning
 
-<p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=eneszeyt&show_icons=true&hide_border=true&theme=github_dark&count_private=true" />
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eneszeyt&layout=compact&hide_border=true&theme=github_dark&langs_count=6" />
-</p>
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=eneszeyt&hide_border=true&theme=github-dark-blue" />
+I'm working my way toward SRE and observability, so lately I read and write mostly about metrics, alerting, and making systems easier to debug. I write about it on [Medium](https://medium.com/@eneszeytin) when I have something worth sharing.
 
 ## Get in touch
 
